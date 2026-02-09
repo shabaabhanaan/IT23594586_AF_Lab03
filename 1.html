@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>javaScript Callbacks</h2>
+<script>
+    function greeting(name) {
+        alert(`Hello, ${name}`);
+    }
+
+    function processUSerInput(callback) {
+        const name = prompt('Please enter your name.');
+        callback(name);
+    }
+
+    processUSerInput(greeting);
+</script>
+</body>
+
+</html>
